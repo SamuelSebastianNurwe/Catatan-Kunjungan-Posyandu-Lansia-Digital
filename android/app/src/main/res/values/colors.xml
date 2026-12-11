@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Warna layanan kesehatan kota untuk native splash -->
+    <color name="splash_background">#0F766E</color>
+    <color name="splash_background_night">#042F2E</color>
+</resources>
